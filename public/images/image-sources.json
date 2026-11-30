@@ -1,0 +1,184 @@
+[
+  {
+    "id": "black-pepper",
+    "path": "/images/black-pepper.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Peppercorns.jpg",
+    "author": "Xitop753",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Black_Peppercorns.jpg/960px-Black_Peppercorns.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  {
+    "id": "cardamom",
+    "path": "/images/cardamom.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cardamom.JPG",
+    "author": "Jonathunder; contrast/brightness revision by Hohum",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Cardamom.JPG/960px-Cardamom.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      960
+    ]
+  },
+  {
+    "id": "tamarind",
+    "path": "/images/malabar tamarind.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tamarind_fruit_pulp.JPG",
+    "author": "Palagiri",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tamarind_fruit_pulp.JPG/960px-Tamarind_fruit_pulp.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  {
+    "id": "cinnamon",
+    "path": "/images/cinnamon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg",
+    "author": "Luc Viatour / https://Lucnix.be",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg/960px-Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      603
+    ]
+  },
+  {
+    "id": "turmeric",
+    "path": "/images/turmeric.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turmeric-powder.jpg",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Turmeric-powder.jpg/960px-Turmeric-powder.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      961
+    ]
+  },
+  {
+    "id": "cloves",
+    "path": "/images/cloves.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cloves.JPG",
+    "author": "Jorge Barrios",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Cloves.JPG/960px-Cloves.JPG?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  {
+    "id": "star-anise",
+    "path": "/images/star-anise.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Star_anise.jpg",
+    "author": "Retro Lenses",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Star_anise.jpg/960px-Star_anise.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      637
+    ]
+  },
+  {
+    "id": "fennel",
+    "path": "/images/fennel.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fennel_seed.jpg",
+    "author": "Holly Cheng",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fennel_seed.jpg/960px-Fennel_seed.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  {
+    "id": "cumin",
+    "path": "/images/cumin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cumin_Seeds.jpg",
+    "author": "Sugeesh",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cumin_Seeds.jpg/960px-Cumin_Seeds.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      720
+    ]
+  },
+  {
+    "id": "coriander",
+    "path": "/images/coriander.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coriander_Seeds.jpg",
+    "author": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Coriander_Seeds.jpg/960px-Coriander_Seeds.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      640
+    ]
+  },
+  {
+    "id": "dry-ginger",
+    "path": "/images/dry-ginger.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dried_Ginger.jpg",
+    "author": "GodwinPaya",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Dried_Ginger.jpg/960px-Dried_Ginger.jpg?utm_campaign=index&utm_content=thumbnail&utm_source=commons.wikimedia.org",
+    "modifications": "Wikimedia thumbnail at 960px; otherwise unmodified",
+    "dimensions": [
+      960,
+      640
+    ]
+  },
+  {
+    "id": "hero",
+    "path": "/images/hero.jpg",
+    "source": "https://unsplash.com/photos/lT7vBQXGFWs",
+    "author": "Rens D",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "imageUrl": "https://images.unsplash.com/photo-1624351251625-cf02b018223c?w=2000&q=85",
+    "modifications": "Unsplash resized download",
+    "dimensions": [
+      2000,
+      1876
+    ]
+  },
+  {
+    "id": "spice-blend",
+    "path": "/images/spice-blend.jpg",
+    "source": "https://unsplash.com/photos/lT7vBQXGFWs",
+    "author": "Rens D",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "imageUrl": "https://images.unsplash.com/photo-1624351251625-cf02b018223c?w=2000&q=85",
+    "modifications": "Unsplash resized download",
+    "dimensions": [
+      2000,
+      1876
+    ]
+  }
+]

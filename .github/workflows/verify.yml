@@ -1,0 +1,34 @@
+name: Verify store
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/create-ci-env.mjs
+      - run: docker compose up -d --wait db
+      - run: npm run db:migrate && npm run db:seed
+      - run: npm run typecheck && npm test
+      - run: |
+          node node_modules/next/dist/bin/next dev --hostname 127.0.0.1 > /tmp/casamalabar-test.log 2>&1 &
+          test_server_pid=$!
+          for attempt in $(seq 1 90); do
+            if curl --fail --silent http://localhost:3000/api/categories >/dev/null; then break; fi
+            sleep 1
+          done
+          npm run test:integration
+          kill "$test_server_pid"
+          wait "$test_server_pid" || true
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - run: npm run build
+      - run: npm audit --omit=dev
+      - if: always()
+        run: docker compose down
