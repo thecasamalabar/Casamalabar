@@ -64,12 +64,22 @@ async function main() {
       "spice-blend",
     ],
   ];
-  for (const [name, slug, description, image] of categories)
-    await db.category.upsert({
+  for (const [name, slug, description, image] of categories) {
+    const category = await db.category.upsert({
       where: { slug },
       create: { name, slug, description, image: `/images/${image}.jpg` },
       update: {},
     });
+    if (
+      slug === "kerala-specialties" &&
+      category.image === "/images/tamarind.jpg"
+    ) {
+      await db.category.update({
+        where: { id: category.id },
+        data: { image: "/images/malabar tamarind.jpg" },
+      });
+    }
+  }
   // Illustrative sample catalogue only. Replace origins, ingredients, prices and stock
   // with verified supplier and packaging information before accepting live orders.
   const products = [
@@ -241,7 +251,7 @@ async function main() {
     });
     const { price, image, category: _cat, short, ...data } = p;
     const sku = "CM-" + p.slug.toUpperCase();
-    await db.product.upsert({
+    const product = await db.product.upsert({
       where: { slug: p.slug },
       update: {},
       create: {
@@ -274,6 +284,15 @@ async function main() {
         },
       },
     });
+    if (p.slug === "malabar-tamarind") {
+      await db.productImage.updateMany({
+        where: { productId: product.id, url: "/images/tamarind.jpg" },
+        data: {
+          url: "/images/malabar tamarind.jpg",
+          alt: "Malabar Tamarind — illustrative ingredient photograph",
+        },
+      });
+    }
   }
   console.log(
     "Seed complete: administrator and 12 illustrative products. Existing records were preserved.",

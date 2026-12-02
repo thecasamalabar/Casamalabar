@@ -76,6 +76,7 @@ export function Footer() {
           <h3>Explore</h3>
           <Link href="/products">The spice collection</Link>
           <Link href="/about">Our story</Link>
+          <Link href="/contact">Contact us</Link>
           <Link href="/account/orders">Your orders</Link>
           <Link href="/shipping">Shipping & returns</Link>
         </div>

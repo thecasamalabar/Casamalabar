@@ -14,9 +14,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }),
   ]);
   return [
-    ...["", "/products", "/categories", "/about", "/quality"].map((p) => ({
-      url: appUrl() + p,
-    })),
+    ...["", "/products", "/categories", "/about", "/quality", "/contact"].map(
+      (p) => ({
+        url: appUrl() + p,
+      }),
+    ),
     ...products.map((p) => ({
       url: `${appUrl()}/products/${p.slug}`,
       lastModified: p.updatedAt,

@@ -10,8 +10,8 @@ export default async function Products({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   return (
-    <main id="main" className="container page-space">
-      <div className="page-title">
+    <main id="main" className="container page-space products-page">
+      <div className="page-title products-title">
         <p className="eyebrow">THE CASAMALABAR COLLECTION</p>
         <h1>
           Find your <em>flavour.</em>

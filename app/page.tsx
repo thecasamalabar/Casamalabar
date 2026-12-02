@@ -38,6 +38,15 @@ export default async function Home() {
           <p className="eyebrow">
             <span /> FROM THE MALABAR COAST, WITH LOVE
           </p>
+          <div className="launch-note" role="status">
+            <span className="launch-indicator" aria-hidden="true" />
+            <span className="launch-copy">
+              <strong>We’ll be serving you soon</strong>
+              <small>
+                A little more time, a lot of care. We can’t wait to welcome you.
+              </small>
+            </span>
+          </div>
           <h1>
             Good food
             <br />

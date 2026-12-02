@@ -6,13 +6,22 @@ import { QuickAdd } from "./product-controls";
 export function ProductCard({ product }: { product: StoreProduct }) {
   const variant =
     product.variants.find((v) => v.stock > 0) || product.variants[0];
+  const image = product.images[0];
+  const imageUrl =
+    product.slug === "malabar-tamarind"
+      ? "/images/malabar%20tamarind.jpg"
+      : image?.url;
   return (
     <article className="product-card">
       <Link className="product-image" href={`/products/${product.slug}`}>
-        {product.images[0] && (
+        {imageUrl && (
           <Image
-            src={product.images[0].url}
-            alt={product.images[0].alt}
+            src={imageUrl}
+            alt={
+              product.slug === "malabar-tamarind"
+                ? "Malabar Tamarind"
+                : image?.alt || product.name
+            }
             fill
             sizes="(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw"
           />

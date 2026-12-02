@@ -13,8 +13,8 @@ export function Header() {
   return (
     <>
       <div className="announcement">
-        A little Kerala. In every kitchen.{" "}
-        <span>Carefully packed · Delivered across India</span>
+        We’ll be serving you soon.{" "}
+        <span>A little Kerala is on its way</span>
       </div>
       <header className="header">
         <div className="container nav">
@@ -33,17 +33,40 @@ export function Header() {
             className={open ? "navigation open" : "navigation"}
             aria-label="Main navigation"
           >
-            <Link href="/products" onClick={() => setOpen(false)}>
+            <Link
+              href="/products"
+              onClick={() => setOpen(false)}
+              aria-current={path.startsWith("/products") ? "page" : undefined}
+            >
               Shop all spices
             </Link>
-            <Link href="/categories" onClick={() => setOpen(false)}>
+            <Link
+              href="/categories"
+              onClick={() => setOpen(false)}
+              aria-current={path.startsWith("/categories") ? "page" : undefined}
+            >
               Collections
             </Link>
-            <Link href="/about" onClick={() => setOpen(false)}>
+            <Link
+              href="/about"
+              onClick={() => setOpen(false)}
+              aria-current={path === "/about" ? "page" : undefined}
+            >
               Our story
             </Link>
-            <Link href="/quality" onClick={() => setOpen(false)}>
+            <Link
+              href="/quality"
+              onClick={() => setOpen(false)}
+              aria-current={path === "/quality" ? "page" : undefined}
+            >
               Our approach
+            </Link>
+            <Link
+              href="/contact"
+              onClick={() => setOpen(false)}
+              aria-current={path === "/contact" ? "page" : undefined}
+            >
+              Contact us
             </Link>
           </nav>
           <div className="nav-actions">
